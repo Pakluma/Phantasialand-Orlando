@@ -1,12 +1,11 @@
 <!DOCTYPE html>
 <html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#070b1f">
-<title>Orlando Live-Karte</title><link rel="icon" href="logo.jpg"><link rel="stylesheet" href="lib/leaflet.css">
+<title>Orlando Live-Karte</title><link rel="icon" href="logo.jpg"><link rel="stylesheet" href="lib/maplibre-gl.css">
 <style>
 @font-face{font-family:Exo;src:url(lib/exo2.woff2);font-weight:100 900}@font-face{font-family:Outfit;src:url(lib/outfit.woff2);font-weight:100 900}
 *{box-sizing:border-box}html,body{margin:0;height:100%;background:#070b1f;color:#eef3ff;font:400 16px/1.4 Outfit,sans-serif}
 #karte{position:fixed;top:0;left:0;right:0;bottom:0;background:#0c1330}
-.leaflet-container{font-family:Outfit;background:#0c1330}.leaflet-tile-pane{filter:invert(1) hue-rotate(190deg) brightness(.85) contrast(.92) saturate(.75)}
-.leaflet-control-attribution{background:rgba(7,11,31,.85)!important;color:#a4b1d8!important}.leaflet-control-attribution a{color:#8fefff!important}
+.maplibregl-map{font:inherit}.maplibregl-ctrl-attrib{background:rgba(7,11,31,.78)!important;color:#dfe6ff!important;font-size:11px;padding:2px 8px!important}.maplibregl-ctrl-attrib a{color:#8fefff!important}
 .oben,.unten{position:fixed;left:12px;right:12px;z-index:800;max-width:460px;margin:0 auto;background:rgba(17,26,56,.97);border:1px solid #2c3a6e;border-radius:18px}
 .oben{top:12px;display:flex;align-items:center;gap:12px;padding:9px 14px 9px 9px}.oben img{width:46px;height:46px;border-radius:12px}
 h1{font:750 19px/1.2 Exo;margin:0}.leise{color:#a4b1d8;font-size:14px}
@@ -15,7 +14,7 @@ h1{font:750 19px/1.2 Exo;margin:0}.leise{color:#a4b1d8;font-size:14px}
 .leute button:focus-visible{outline:2px solid #22e0f5}.leute small{color:#a4b1d8;font-size:13px}
 .punkt{width:36px;height:36px;border-radius:50%;display:flex;align-items:center;justify-content:center;font:700 15px Exo;color:#070b1f}
 .pin{width:42px;height:42px;display:flex;align-items:center;justify-content:center;border-radius:50% 50% 50% 4px;transform:rotate(-45deg);border:2px solid #fff;font:800 16px Exo;color:#070b1f;box-shadow:0 3px 12px rgba(0,0,0,.6)}.pin span{transform:rotate(45deg)}
-.park{display:flex;flex-direction:column;align-items:center;color:#fff;font:600 12px/1.15 Outfit;text-align:center;text-shadow:0 0 4px #000,0 0 4px #000,0 0 4px #000}.park i{width:12px;height:12px;border-radius:50%;background:#9a7bff;border:2px solid #fff;margin-bottom:3px}
+.park{display:flex;flex-direction:column;align-items:center}.park span{border-radius:50%;border:4px solid;background-size:cover;background-position:50% 40%;box-shadow:0 0 0 2px #fff,0 4px 14px rgba(10,8,50,.6)}.park b{margin-top:-7px;font:700 13px/1.2 Exo;color:#070b1f;padding:4px 9px;border-radius:10px;border:2px solid #fff;white-space:nowrap;position:relative}
 </style></head><body>
 <div id="karte"></div><div class="oben"><img src="logo.jpg" alt=""><div><h1>Wo sind wir gerade?</h1><div class="leise" id="info">Karte wird geladen …</div></div></div><div class="unten" id="unten" hidden></div>
-<script src="lib/leaflet.js"></script><script src="karte.js"></script></body></html>
+<script src="lib/maplibre-gl.js"></script><script src="kartenstil.js"></script><script src="fotos.js"></script><script src="karte.js"></script></body></html>
