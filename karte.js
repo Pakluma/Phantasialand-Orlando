@@ -58,7 +58,7 @@ function zeigePlan(j) {
   let h = '';
   for (let i = 1; i <= n; i++) { const e = plan.filter(p => p.tag === i);
     h += `<li class="${i === heute ? 'heute' : heute > 0 && i < heute ? 'alt' : ''}"><h3><span class="lang">${i === heute ? 'Heute, ' : i === heute + 1 && heute > 0 ? 'Morgen, ' : i === heute - 1 ? 'Gestern, ' : ''}${datum(i)}</span><span class="kurz">${i === heute ? '<em>Heute</em>' : i === heute + 1 && heute > 0 ? '<em>Morgen</em>' : i === heute - 1 && heute > 1 ? '<em>Gestern</em>' : ''}${kurzTag(i)}</span></h3>${e.map(p => { const f = PARKS[p.art] && FOTOS[p.art] && FOTOS[p.art][0];
-      return `<div class="ziel${f || p.art === 'villa' ? ' bunt' : ''}${p.art === 'villa' ? ' haus' : ''}"${f ? ` style="background-image:linear-gradient(20deg,${PARKS[p.art][1]}d9,${PARKS[p.art][1]}40 45%,transparent 70%),linear-gradient(0deg,#070b1fb3,transparent 70%),url('${fotoUrl(f).replace(/'/g, '%27')}')"` : ''}>${p.art === 'villa' ? HAUS : ''}<b>${esc(p.titel)}</b>${p.zeit ? `<small>${esc(p.zeit)} Uhr</small>` : ''}</div>`; }).join('') || '<div class="offen">Noch offen</div>'}</li>`; }
+      return `<div class="ziel${f || p.art === 'villa' ? ' bunt' : ''}${p.art === 'villa' ? ' haus' : ''}"${f ? ` style="background-image:linear-gradient(20deg,${PARKS[p.art][1]}d9,${PARKS[p.art][1]}40 45%,transparent 70%),linear-gradient(0deg,#070b1fb3,transparent 70%),url('${fotoUrl(f).replace(/'/g, '%27')}')"` : ''}><b>${esc(p.titel)}</b>${p.zeit ? `<small>${esc(p.zeit)} Uhr</small>` : ''}</div>`; }).join('') || '<div class="offen">Noch offen</div>'}</li>`; }
   $('tage').innerHTML = h; zuHeute();
 }
 /* Heute steht oben, gestern schaut noch heraus */
