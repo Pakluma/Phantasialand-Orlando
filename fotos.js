@@ -9,6 +9,8 @@ ioa: [['c/c4/Wizarding_World_of_Harry_Potter_Castle.jpg', 'Schloss Hogwarts', 'C
 eu: [['5/5f/Chronos_Tower_Front_Epic_Universe.jpg', 'Chronos Tower', 'Gfgbeach', 'CC0'], ['4/44/Stardust_Racers_3.jpg', 'Stardust Racers', 'Jeremy Thompson', 'CC BY 4.0'], ['8/88/How_to_Train_Your_Dragon_-_Isle_of_Berk_-_54563945175.jpg', 'Isle of Berk', 'Martin Lewison', 'CC BY 2.0']],
 vb: [['6/69/Krakatau_at_Volcano_Bay.jpg', 'Vulkan Krakatau', 'NBCUniversal', 'CC BY-SA 4.0'], ['1/17/Volcano_Bay_%2836915326070%29.jpg', 'Volcano Bay', 'elisfkc', 'CC BY-SA 2.0']],
 tl: [['d/d8/Disney%27s_Typhoon_Lagoon_%2828923104866%29.jpg', 'Typhoon Lagoon', 'Chad Sparkes', 'CC BY 2.0'], ['4/41/Crush_%27n%27_Gusher_%2834144801952%29.jpg', 'Crush ’n’ Gusher', 'elisfkc', 'CC BY-SA 2.0']],
-bb: [['c/ca/WDW_Blizzard_Beach_entrance.JPG', 'Eingang', 'JZ85', 'CC BY-SA 3.0'], ['9/91/Summit_Plummet_from_Blizzard_Beach_Entrance_-_panoramio.jpg', 'Summit Plummet', 'Evan Nichols', 'CC BY 3.0']]
+bb: [['c/ca/WDW_Blizzard_Beach_entrance.JPG', 'Eingang', 'JZ85', 'CC BY-SA 3.0'], ['9/91/Summit_Plummet_from_Blizzard_Beach_Entrance_-_panoramio.jpg', 'Summit Plummet', 'Evan Nichols', 'CC BY 3.0']],
+sw: [['9/97/Kraken%27s_loop_and_Mako%27s_lift_hill_across_the_lake_from_the_Waterfront%2C_buoys_in_the_water%2C_SeaWorld_Orlando%2C_March_2021_-_ThrillZing.jpg', 'Kraken und Mako', 'ThrillZing', 'CC BY 4.0'], ['7/7c/Mako_%28SeaWorld_Orlando%29_1.jpg', 'Mako', 'Jeremy Thompson', 'CC BY 2.0']],
+bg: [['e/ef/Busch_Gardens_Tampa_101.jpg', 'SheiKra', 'Jeremy Thompson', 'CC BY 2.0'], ['2/2c/Giraffe_at_Busch_Gardens_Tampa.jpg', 'Serengeti', 'FirstDrop87', 'CC BY-SA 4.0'], ['c/c1/Kumba_at_Busch_Gardens_Tampa_Bay_3.jpg', 'Kumba', 'Jeremy Thompson', 'CC BY 2.0']]
 };
 window.fotoUrl = f => 'https://thumb.wikimedia.org/wikipedia/commons/thumb/' + f[0] + '/500px-' + f[0].split('/').pop();
