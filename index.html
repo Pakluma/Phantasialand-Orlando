@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#070b1f">
-<title>Orlando Live-Karte</title><link rel="icon" href="logo.jpg"><link rel="stylesheet" href="lib/maplibre-gl.css">
+<title>Orlando Live-Karte</title><link rel="icon" href="logo.jpg?v=e50d3c7dc8"><link rel="stylesheet" href="lib/maplibre-gl.css?v=576b085fdd">
 <style>
 @font-face{font-family:Exo;src:url(lib/exo2.woff2);font-weight:100 900}@font-face{font-family:Outfit;src:url(lib/outfit.woff2);font-weight:100 900}
 *{box-sizing:border-box}html,body{margin:0;height:100%;background:#070b1f;color:#eef3ff;font:400 16px/1.4 Outfit,sans-serif}
@@ -29,7 +29,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 #tage{list-style:none;margin:0;padding:10px 9px 30px;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:none;flex:1;position:relative}
 #tage li{margin-bottom:15px}#tage h3{font:700 15px/1.3 Exo;margin:0 0 6px;color:#c6d0f2}#tage .heute h3{color:#ffd27a;font-size:17px}#tage .alt{opacity:.5}
 .ziel{display:flex;flex-direction:column;justify-content:flex-end;border-radius:14px;padding:11px 13px;background:#18234a;margin-bottom:6px}.ziel.bunt{min-height:96px;background-size:cover;background-position:50% 42%;text-shadow:0 1px 5px rgba(0,0,0,.8)}.ziel.bunt b{font:800 19px/1.15 Exo}
-.ziel.haus{background:linear-gradient(20deg,#f0a63cd9,#f0a63c40 45%,transparent 70%),linear-gradient(0deg,#070b1fb3,transparent 70%),url(villa.jpg) 50% 62%/cover}
+.ziel.haus{background:linear-gradient(20deg,#f0a63cd9 0%,#f0a63c59 30%,transparent 58%),linear-gradient(0deg,#070b1fb3,transparent 55%),url(villa.jpg?v=be0dfbf348) 50% 62%/cover}.ziel svg{display:none}
 .heute .ziel{outline:2px solid #ffd27a}.offen{border:1.5px dashed #46548f;border-radius:12px;padding:9px 13px;color:#a4b1d8;font-size:14px}
 @media(max-width:899px){#plan:not(.an) .lang{display:none}#plan:not(.an) .kurz{display:block}.kurz em{display:block;font-style:normal;font-size:14px;color:#fff}#plan:not(.an) .heute .kurz em{color:#ffd27a}#plan:not(.an) #tage h3{font-size:12.5px;margin-bottom:4px}#plan:not(.an) #tage li{margin-bottom:12px}#plan:not(.an) .ziel{padding:7px 8px;border-radius:11px}#plan:not(.an) .ziel.bunt{min-height:74px}#plan:not(.an) .ziel b,#plan:not(.an) .ziel.bunt b{font:800 13px/1.15 Exo;overflow-wrap:anywhere}#plan:not(.an) .ziel small{font-size:11.5px}#plan:not(.an) .offen{padding:6px 7px;font-size:12px}}
 @media(min-width:900px){#plan{width:380px;cursor:default}.pkopf{padding:18px 18px 13px}.pkopf h2{font-size:23px}.pkopf .leise{font-size:14.5px}#tage{padding:12px 18px 30px}.gueltig .oben,.gueltig .unten{right:392px}#wechsel{top:auto;bottom:34px}}
@@ -51,6 +51,6 @@ button{font:inherit;color:inherit;cursor:pointer}
 .gperson em{transform:rotate(45deg);font:850 15px Exo,sans-serif}
 #globus{position:fixed}
 </style></head><body>
-<div id="karte"></div><div id="globus" class="globus" hidden></div><button id="wechsel"></button><div class="oben"><img src="logo.jpg" alt=""><div><h1>Wo sind wir?</h1><div class="leise" id="info">Karte wird geladen …</div></div></div>
+<div id="karte"></div><div id="globus" class="globus" hidden></div><button id="wechsel"></button><div class="oben"><img src="logo.jpg?v=e50d3c7dc8" alt=""><div><h1>Wo sind wir?</h1><div class="leise" id="info">Karte wird geladen …</div></div></div>
 <aside id="plan" aria-label="Wochenplan"><div class="pkopf"><h2>Unser Wochenplan</h2><div class="leise" id="stand"></div></div><ol id="tage"></ol></aside><div class="unten" id="unten" hidden></div>
-<script src="lib/maplibre-gl.js"></script><script src="kartenstil.js"></script><script src="fotos.js"></script><script src="karte.js"></script></body></html>
+<script src="lib/maplibre-gl.js?v=be9633c4d8"></script><script src="kartenstil.js?v=95e6f439d9"></script><script src="fotos.js?v=0c218ce1a2"></script><script src="karte.js?v=e75c9f12ed"></script></body></html>

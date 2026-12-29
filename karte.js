@@ -23,7 +23,7 @@ const vor = t => { const m = Math.round((Date.now() - new Date(t)) / 60000); ret
 /* Mini-Planet: Startansicht */
 let planetAn = true, villa = null;
 const planetLeute = () => { if (window.GLOBUS) GLOBUS.leute(da.filter(p => p.lat != null).map(p => ({ id: p.id, name: p.name, kz: kurz(p), farbe: farbe(p.farbe), lat: p.lat, lng: p.lng, alt: Date.now() - new Date(p.zeit) > 9e5 }))); };
-const geladen = new Promise((ja, nein) => { const e = document.createElement('script'); e.src = 'lib/globus.js'; e.onload = ja; e.onerror = nein; document.head.append(e); });
+const geladen = new Promise((ja, nein) => { const e = document.createElement('script'); e.src = 'lib/globus.js?v=4fd851f33e'; e.onload = ja; e.onerror = nein; document.head.append(e); });
 async function planet() {
   $('globus').hidden = false; $('wechsel').innerHTML = KARTE + 'Karte';
   try {
